@@ -38,13 +38,15 @@
   .sub{color:var(--muted);margin-bottom:40px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
   .card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:10px;padding:28px}
-  .card:nth-child(1){border-top-color:var(--c)}.card:nth-child(2){border-top-color:var(--m)}.card:nth-child(3){border-top-color:var(--accent)}
+  .card:nth-child(4n+1){border-top-color:var(--c)}.card:nth-child(4n+2){border-top-color:var(--m)}.card:nth-child(4n+3){border-top-color:var(--y)}.card:nth-child(4n){border-top-color:var(--accent)}
+  #services{background:#faf8f6;border-bottom:1px solid var(--line)}
   .card h3{font-family:Fraunces,serif;font-size:1.3rem;margin-bottom:8px}
   .card p{color:var(--muted);font-size:.97rem}
   .contact{background:#faf8f6;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
   .info dt{font-size:.8rem;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-top:22px}
   .info dd{font-size:1.1rem;font-weight:500}
+  .info dd+dd{margin-top:4px}
   iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:14px}
   footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.9rem}
   footer a{margin:0 10px}
@@ -58,6 +60,7 @@
   <div class="wrap">
     <a href="#" class="logo"><img src="logo.png" alt="Digital Fotoz, Pre-press Solutions"></a>
     <nav>
+      <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#visit">Visit us</a>
       <a href="#contact">Contact</a>
@@ -70,11 +73,26 @@
   <div class="wrap">
     <span class="tag">Pre-press Solutions</span>
     <h1>Digital <span>Fotoz</span>, Lahore</h1>
-    <p>Lower Mall, Lahore. Message us on WhatsApp or give us a call.</p>
+    <p>Photography, pre-press and digital printing since 1992. Lower Mall, Lahore. Message us on WhatsApp or give us a call.</p>
     <p class="urdu">ڈیجیٹل فوٹوز، لوئر مال لاہور</p>
     <div class="btns">
       <a class="btn wa" href="https://wa.me/923218420443" target="_blank" rel="noopener">WhatsApp us</a>
       <a class="btn call" href="tel:+923218420443">Call 0321 8420443</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="sub">Photography, pre-press and digital printing in Lahore since 1992.</p>
+    <div class="grid svc">
+      <div class="card"><h3>Pre-press</h3><p>Repro house and pre-press services.</p></div>
+      <div class="card"><h3>Photography</h3><p>Product photography of all kinds, and model photography.</p></div>
+      <div class="card"><h3>Graphic design</h3><p>Design work, from brand identity onwards.</p></div>
+      <div class="card"><h3>Drum scanning</h3><p>Drum scanning service.</p></div>
+      <div class="card"><h3>Film</h3><p>Film services.</p></div>
+      <div class="card"><h3>Digital printing</h3><p>Digital printing service.</p></div>
     </div>
   </div>
 </section>
@@ -107,8 +125,10 @@
       <dl class="info">
         <dt>Address</dt>
         <dd>SER-96, R-3/A 3/B/A, Lower Mall, Lahore, Pakistan</dd>
+        <dd>3C Court Street, Lower Mall, St Nagar, Lahore</dd>
         <dt>Phone</dt>
         <dd><a href="tel:+923218420443">0321 8420443</a></dd>
+        <dd><a href="tel:+923233338183">0323 3338183</a></dd>
         <dt>WhatsApp</dt>
         <dd><a href="https://wa.me/923218420443" target="_blank" rel="noopener">+92 321 8420443</a></dd>
         <dt>Email</dt>
